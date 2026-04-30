@@ -1,6 +1,6 @@
 {
-  "name": "@drixev/easy-fetch",
-  "author": "@drixev",
+  "name": "@drixev-tools/easy-fetch",
+  "author": "drixev",
   "description": "Lightweight fetch wrapper with interceptors support",
   "keywords": [
     "fetch",
@@ -9,7 +9,6 @@
     "typescript",
     "api"
   ],
-  "funding": "https://buymeacoffee.com/drixev",
   "license": "MIT",
   "files": [
     "dist"

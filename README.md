@@ -3,8 +3,6 @@
 [![npm version](https://img.shields.io/npm/v/@drixev/easy-fetch.svg)](https://www.npmjs.com/package/@drixev/easy-fetch)
 [![License](https://img.shields.io/npm/l/@drixev/easy-fetch.svg)](LICENSE)
 
-<DESCRIPTION>
-
 A lightweight and flexible wrapper around the Fetch API that simplifies HTTP requests with reusable clients and pre-defined clients support.
 
 ## Features
